@@ -10,6 +10,13 @@ No geral a cultura é voltada para gestão de pessoas, ter o cliente sempre em m
 
 Em entrevista ao Cia de Talentos, ele citou a estratégia do "time de duas pizzas". Trata-se da ideia de que todas as equipes devem ser compostas por um número de pessoas que conseguisse dividir duas pizzas. "Dessa forma, temos leveza e agilidade", afirmou.
 
+# Onde estão os desenvolvedores?
+
+Amazon.com é uma empresa multinacional de tecnologia norte-americana com sede em Seattle, Washington.
+
+![Planta da Sede da Amazon em Seattle](https://images.adsttc.com/media/images/5d16/0f49/284d/d140/0200/00ab/slideshow/FINAL_AMAZON_FLOOR_PLANS_AU.jpg?1561726786)
+![](https://images.adsttc.com/media/images/5d16/0f3c/284d/d140/0200/00aa/slideshow/FINAL_AMAZON_SECTIONS_AU.jpg?1561726773)
+![Sede da Amazon vista de cima](https://images.adsttc.com/media/images/5d16/0ff0/284d/d168/6000/0106/slideshow/feature_-_01_100876_02_Amazon_Spheres_N13_large.jpg?1561726933)
 
 # Tecnologias e Linguagens:
 
