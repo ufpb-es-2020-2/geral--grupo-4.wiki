@@ -16,6 +16,8 @@ O Prime Video é um serviço de vídeo sob demanda. Competindo com a Netflix, Di
 
 O serviços de assinatura incluem as taxas da associação ao Amazon Prime, fornecendo entrega rápida e outros benefícios, incluindo acesso ao seu conteúdo digital: e-books e áudio, livros, vídeo digital e música, que também são vendidos como serviços autônomos.
 
+![](https://disfold.com/wp-content/uploads/2020/04/amazon-revenue-streams-2019.jpg)
+
 * Serviços de assinatura: US $ 19,2 bilhões – 6,8% da receita líquida total (+ 35,6% vs. 2018)
 
 # Distribuição geográfica da receita da Amazon em 2019
