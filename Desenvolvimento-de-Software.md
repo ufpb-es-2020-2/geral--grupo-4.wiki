@@ -1,4 +1,4 @@
-# Historia e Cultura:
+# Cultura:
 
 Uma das maiores empresas do mundo, a Amazon é a líder mundial incontestada de comércio eletrônico. Graças à sua dedicação aos clientes, à grande variedade de produtos e serviços e à presença global, a Amazon ganha bilhões de dólares e pretende continuar expandindo seu domínio sobre compras on-line e muito mais.
 
@@ -13,7 +13,7 @@ Em entrevista ao Cia de Talentos, ele citou a estratégia do "time de duas pizza
 
 # Tecnologias e Linguagens:
 
--Amazon CloudFront;<br /> 
+-Amazon CloudFront;<br />
 -Amazon Web Services;<br />
 -C++;<br />
 -Java;<br />
