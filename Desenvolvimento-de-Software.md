@@ -31,7 +31,7 @@ Emirados Árabes<br />
 Índia<br />
 Japão<br />
 Turquia<br />
-### Ásia:
+### Europa:
 Alemanha<br />
 França<br />
 Países Baixos<br />
