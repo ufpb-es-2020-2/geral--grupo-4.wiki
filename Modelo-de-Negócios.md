@@ -76,3 +76,13 @@ O relatório anual também expõe vários fatores de risco que pesam nas decisõ
 * A regulamentação do governo está mudando e pode afetar negativamente a Amazônia. A responsabilidade fiscal e a obrigação de cobrança estão aumentando.
 
 Com esses objetivos e ameaças expressos abertamente, a direção geral que a Amazon está tomando é óbvia: aumentar suas vendas, reduzir custos variáveis, diminuir a exposição a riscos externos, investir em tecnologia e infraestrutura. Essa intenção geral se manifesta ainda mais pelas aquisições e investimentos que já foram concluídos.
+
+# **Stakeholders**
+
+* **Jeff P. Bezos** – Presidente, CEO, Presidente do Conselho
+* **Jeffrey M. Blackburn** – Vice-presidente sênior de desenvolvimento de negócios
+* **Andrew R. Jassy** – CEO da Amazon Web Services
+* **Brian T. Olsavsky** – Vice-Presidente Sênior e Diretor Financeiro
+* **Shelley L. Reynolds** – vice-presidente, controlador mundial e diretor de contabilidade
+* **Jeffrey A. Wilke** – CEO Consumidor Mundial
+* **David A. Zapolsky** – Vice-Presidente Sênior, Conselheiro Geral e Secretário
