@@ -21,3 +21,12 @@ O serviços de assinatura incluem as taxas da associação ao Amazon Prime, forn
 * Serviços de assinatura: US $ 19,2 bilhões – 6,8% da receita líquida total (+ 35,6% vs. 2018)
 
 # Distribuição geográfica da receita da Amazon em 2019
+
+Mergulhando mais fundo nas atividades da Amazon em todo o mundo, o relatório anual também detalha algumas informações sobre a origem geográfica de suas receitas. Dissecando as receitas agregadas de seus três segmentos principais (América do Norte, Internacional e AWS) por países, o relatório demonstra como os Estados Unidos continuam sendo extremamente importantes para a Amazônia.
+
+* Estados Unidos: US $ 193,6 bilhões – 69,0% da receita líquida total (+ 20,9% vs. 2018)
+* Alemanha: US $ 22,2 bilhões – 7,9% do total da receita líquida (+ 11,8% vs. 2018)
+* Reino Unido: US $ 17,5 bilhões – 6,2% do total da receita líquida (+ 20,7% vs. 2018)
+* Japão: US $ 16,0 bilhões – 5,7% do total da receita líquida (+ 15,7% vs. 2018)
+* Resto do mundo: US $ 31,1 bilhões – 11,1% do total da receita líquida (+ 27,0% vs. 2018)
+* Total: US $ 280,5 bilhões (+ 20,5% vs. 2018)
