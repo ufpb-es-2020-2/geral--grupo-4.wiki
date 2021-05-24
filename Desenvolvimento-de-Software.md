@@ -18,6 +18,26 @@ Amazon.com é uma empresa multinacional de tecnologia norte-americana com sede e
 ![](https://images.adsttc.com/media/images/5d16/0f3c/284d/d140/0200/00aa/slideshow/FINAL_AMAZON_SECTIONS_AU.jpg?1561726773)
 ![Sede da Amazon vista de cima](https://images.adsttc.com/media/images/5d16/0ff0/284d/d168/6000/0106/slideshow/feature_-_01_100876_02_Amazon_Spheres_N13_large.jpg?1561726933)
 
+Amazon em geral distribuiu sedes ao redor do mundo, como pelo menos uma em cada continente:
+### Américas:
+Brasil<br />
+Canadá<br />
+México<br />
+Estados Unidos<br />
+### Ásia:
+China<br />
+Cingapura<br />
+Emirados Árabes<br />
+Índia<br />
+Japão<br />
+Turquia<br />
+### Ásia:
+Alemanha<br />
+França<br />
+Países Baixos<br />
+Reino Unido<br />
+### Oceania:
+Austrália<br />
 # Tecnologias e Linguagens:
 
 -Amazon CloudFront;<br />
