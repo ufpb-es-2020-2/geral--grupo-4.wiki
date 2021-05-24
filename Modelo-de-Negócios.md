@@ -41,7 +41,7 @@ A maior despesa de todas, **custo das vendas** inclui o preço de compra de prod
 
 * **Marketing** Os custos incluem principalmente gastos com publicidade e folha de pagamento para funcionários em operações de marketing e vendas. Eles também incluem comissões de vendas para a AWS e comissões pagas a terceiros referentes a vendas para a Amazon.
 
-* Geral e administrativo os custos consistem principalmente de funções corporativas, incluindo folha de pagamento, despesas de instalações e equipamentos e honorários profissionais e de litígio.
+* **Geral e administrativo** os custos consistem principalmente de funções corporativas, incluindo folha de pagamento, despesas de instalações e equipamentos e honorários profissionais e de litígio.
 
 * **De outros** as despesas operacionais consistem em outras despesas de amortização de ativos e de liquidação legal.
 
