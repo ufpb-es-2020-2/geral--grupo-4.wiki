@@ -40,9 +40,23 @@ Reino Unido<br />
 Austrália<br />
 # Tecnologias e Linguagens:
 
--Amazon CloudFront;<br />
--Amazon Web Services;<br />
--C++;<br />
--Java;<br />
+**-C++;**<br />
 
+C++ é uma linguagem de programação compilada multi-paradigma e de uso geral. Desde os anos 1990 é uma das linguagens comerciais mais populares, sendo bastante usada também na academia por seu grande desempenho e base de utilizadores.
+
+**-Java;**<br />
+
+Java é o ambiente computacional, ou plataforma, criada pela empresa estadunidense Sun Microsystems, e vendida para a Oracle depois de alguns anos. A plataforma permite desenvolver programas utilizando a linguagem de programação Java.
+
+**-Amazon Web Services;**<br />
+
+Amazon Web Services, também conhecido como AWS, é uma plataforma de serviços de computação em nuvem, que formam uma plataforma de computação na nuvem oferecida pela Amazon.com. Os serviços são oferecidos em várias geográficas distribuídas pelo mundo.
+
+**-Amazon CloudFront;**<br />
+
+O Amazon CloudFront é um serviço rápido de rede de entrega de conteúdo (CDN) que entrega dados, vídeos, aplicações e APIs a clientes em todo o mundo com segurança, baixa latência e altas velocidades de transferência em um ambiente de uso facilitado para desenvolvedores.
+
+O CloudFront oferece os recursos de segurança mais avançados, incluindo criptografia de campo e suporte à HTTPS, integrados facilmente aoAWS Shield, AWS Web Application Firewall e Route 53 para proteger contra vários tipos de ataques, incluindo ataques de DDoS na camada de rede e aplicações. Esses serviços residem juntos em pontos de presença das redes (dimensionados globalmente e conectados por meio do backbone da rede AWS) fornecendo uma experiência mais segura, de alto desempenho e disponível para os usuários.
+
+O CloudFront funciona facilmente com qualquer origem da AWS, como o Amazon S3, Amazon EC2, Elastic Load Balancing ou com qualquer origem HTTP personalizada. É possível personalizar a entrega de conteúdo por meio do CloudFront usando os recursos de computação de borda segura e programável do CloudFront Functions e do AWS Lambda@Edge.
 
