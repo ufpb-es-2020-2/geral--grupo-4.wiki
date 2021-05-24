@@ -86,3 +86,8 @@ Com esses objetivos e ameaças expressos abertamente, a direção geral que a Am
 * **Shelley L. Reynolds** – vice-presidente, controlador mundial e diretor de contabilidade
 * **Jeffrey A. Wilke** – CEO Consumidor Mundial
 * **David A. Zapolsky** – Vice-Presidente Sênior, Conselheiro Geral e Secretário
+
+
+## Referências:
+
+https://pt.disfold.com/como-amazon-cria-usa-bilhoes/#subscriptions
