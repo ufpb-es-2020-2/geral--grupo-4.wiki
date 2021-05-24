@@ -9,3 +9,13 @@ Mas a Amazon não é mais apenas uma empresa de varejo. Ela está firmemente eng
 No geral a cultura é voltada para gestão de pessoas, ter o cliente sempre em mente também influencia na forma de conceber novos produtos e serviços. Segundo Morais, um dos mecanismos que ajuda a manter a motivação do time é o que ele chama de working backwards (algo como "trabalhar de trás para frente"): primeiro, as equipes entendem as necessidades dos clientes, depois, voltam ao desenvolvimento em conjunto.
 
 Em entrevista ao Cia de Talentos, ele citou a estratégia do "time de duas pizzas". Trata-se da ideia de que todas as equipes devem ser compostas por um número de pessoas que conseguisse dividir duas pizzas. "Dessa forma, temos leveza e agilidade", afirmou.
+
+
+# Tecnologias e Linguagens:
+
+-Amazon CloudFront;<br /> 
+-Amazon Web Services;<br />
+-C++;<br />
+-Java;<br />
+
+
