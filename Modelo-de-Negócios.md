@@ -30,3 +30,49 @@ Mergulhando mais fundo nas atividades da Amazon em todo o mundo, o relatório an
 * Japão: US $ 16,0 bilhões – 5,7% do total da receita líquida (+ 15,7% vs. 2018)
 * Resto do mundo: US $ 31,1 bilhões – 11,1% do total da receita líquida (+ 27,0% vs. 2018)
 * Total: US $ 280,5 bilhões (+ 20,5% vs. 2018)
+
+# Os custos operacionais da Amazon
+
+A maior despesa de todas, **custo das vendas** inclui o preço de compra de produtos de consumo, custos de remessa de entrada e saída e centros de classificação e entrega, se a Amazon for o fornecedor de serviços de transporte, bem como os custos de hospedagem e distribuição de mídia digital.
+
+* **Cumprimento** inclui principalmente os custos operacionais e de pessoal da América do Norte e centros de atendimento internacionais, lojas físicas e centros de atendimento ao cliente. Esses custos são responsáveis ​​principalmente pelo recebimento, armazenamento, embalagem e preparação de remessas de mercadorias, processamento de pagamentos, cadeia de suprimentos para dispositivos eletrônicos da Amazon e pagamentos a serviços de terceiros para essas operações.
+
+* **Tecnologia e conteúdo** os custos consistem em folha de pagamento para funcionários em pesquisa e desenvolvimento, desenvolvimento, design e manutenção de lojas, criação e exibição de produtos e serviços e infraestruturas, como servidores e equipamentos de rede, aluguel, serviços públicos e despesas de suporte para Amazon e AWS.
+
+* **Marketing** Os custos incluem principalmente gastos com publicidade e folha de pagamento para funcionários em operações de marketing e vendas. Eles também incluem comissões de vendas para a AWS e comissões pagas a terceiros referentes a vendas para a Amazon.
+
+* Geral e administrativo os custos consistem principalmente de funções corporativas, incluindo folha de pagamento, despesas de instalações e equipamentos e honorários profissionais e de litígio.
+
+* **De outros** as despesas operacionais consistem em outras despesas de amortização de ativos e de liquidação legal.
+
+**Custos operacionais da Amazon em 2019**
+
+* Custo das vendas: US $ 165,5 bilhões – 62,2% dos custos totais (+ 19,0% vs. 2018)
+* Realização: US $ 40,2 bilhões – 15,1% dos custos totais (+ 18,2% vs. 2018)
+* Tecnologia e conteúdo: US $ 35,9 bilhões – 13,5% dos custos totais (+ 24,6% vs. 2018)
+* Marketing: US $ 18,9 – 7,1% dos custos totais (+ 36,7% vs. 2018)
+* Geral e administrativa: US $ 5,2 – 2,0% dos custos totais (+ 20,0% vs. 2018)
+* Outros: US $ 0,2 – 0,1% dos custos totais (-32,1% vs. 2018)
+* Custos operacionais totais: US $ 266,0 (+ 20,6% vs. 2018)
+
+# Objetivos e ameaças da Amazon
+
+Em seu relatório anual, a Amazon estabeleceu o foco e as metas principais das empresas. Essas observações são críticas para compreender as operações atuais da empresa e os futuros movimentos e investimentos estratégicos; alguns dos pontos mais importantes podem ser resumidos da seguinte forma:
+
+* A principal fonte de receita da Amazon vem da venda de produtos e serviços aos clientes, o que permite que você gire seu inventário rapidamente e tenha um ciclo operacional de geração de caixa.
+* O foco financeiro da Amazon está no crescimento sustentável a longo prazo dos fluxos de caixa livres.
+* A Amazon procura reduzir seus custos variáveis ​​por unidade e trabalhar para alavancar seus custos fixos.
+* A Amazon espera que seus gastos em tecnologia e conteúdo aumentem. A empresa contratará mais funcionários com foco em tecnologia, investirá em tecnologia e conteúdo para apoiar sua expansão geográfica, a funcionalidade cruzada de seus sistemas e operações, aumentar a AWS e sua infraestrutura de tecnologia.
+
+O relatório anual também expõe vários fatores de risco que pesam nas decisões de investimento da Amazon. Eles podem ser resumidos da seguinte forma:
+
+* A concorrência contra os principais negócios da Amazon é intensa e intensificada.
+* A expansão global da Amazon utiliza muitos recursos gerenciais, operacionais, financeiros e outros da empresa e expõe a empresa a vários riscos. Sua expansão de escopo com novos produtos, serviços e tecnologias também traz novos riscos adicionais.
+* Está sujeito a flutuações significativas nos resultados operacionais e na taxa de crescimento devido a um grande número de fatores que afetam todos os aspectos de seus negócios e a sazonalidade importante das atividades.
+* A Amazon enfrenta riscos específicos em seu atendimento e data centers e aumenta a complexidade para antecipar a demanda, otimizar estoques e gerenciar remessas de entrada e saída.
+* Está exposta a vários riscos de seus acordos, alianças e parcerias com outros negócios, bem como com fornecedores e contratos governamentais.
+* A Amazon também está sujeita aos riscos mais comuns de integrar com sucesso suas aquisições e investimentos, câmbio, contratação e retenção de grandes * talentos em cargos seniores, dados, infraestrutura técnica e segurança de estoque, proteção de propriedade intelectual, reclamações de violação de propriedade intelectual e outros processos, e fraude.
+* O modelo de negócios da Amazon está mudando rapidamente e seu preço das ações é altamente volátil.
+* A regulamentação do governo está mudando e pode afetar negativamente a Amazônia. A responsabilidade fiscal e a obrigação de cobrança estão aumentando.
+
+Com esses objetivos e ameaças expressos abertamente, a direção geral que a Amazon está tomando é óbvia: aumentar suas vendas, reduzir custos variáveis, diminuir a exposição a riscos externos, investir em tecnologia e infraestrutura. Essa intenção geral se manifesta ainda mais pelas aquisições e investimentos que já foram concluídos.
