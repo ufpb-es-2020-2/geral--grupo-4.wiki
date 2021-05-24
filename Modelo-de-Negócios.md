@@ -91,3 +91,5 @@ Com esses objetivos e ameaças expressos abertamente, a direção geral que a Am
 ## Referências:
 
 https://pt.disfold.com/como-amazon-cria-usa-bilhoes/#subscriptions
+
+https://g1.globo.com/economia/tecnologia/noticia/2021/04/29/lucro-da-amazon-sobe-220-no-1o-trimestre-para-us-811-bilhoes.ghtml
