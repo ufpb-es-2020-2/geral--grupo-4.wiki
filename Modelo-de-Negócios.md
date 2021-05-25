@@ -28,6 +28,7 @@ Mergulhando mais fundo nas atividades da Amazon em todo o mundo, o relatório an
 * Japão: US $ 16,0 bilhões – 5,7% do total da receita líquida (+ 15,7% vs. 2018)
 * Resto do mundo: US $ 31,1 bilhões – 11,1% do total da receita líquida (+ 27,0% vs. 2018)
 * Total: US $ 280,5 bilhões (+ 20,5% vs. 2018)
+
 # Números 1º trimestre de 2021
 
 A Amazon registrou lucro líquido de US$ 8,11 bilhões no primeiro trimestre deste ano, o que representa alta de 219,8% em relação ao mesmo período de 2020. O resultado veio acima das estimativas da companhia, que esperava entre US$ 3 bilhões e US$ 6,5 bilhões de lucro entre janeiro e março.
@@ -36,6 +37,10 @@ O serviços de assinatura incluem as taxas da associação ao Amazon Prime, forn
 A receita líquida da companhia cresceu 43,8% no comparativo trimestral, para US$ 108,5 bilhões. E as vendas líquidas, excluídos os US$ 2,1 bilhões de efeito positivo cambial, avançaram 41% entre os trimestres.
 
 Em relatório de resultados, o diretor-presidente da companhia, Jeff Bezos, destaca que os assinantes do Amazon Prime Video no último trimestre ultrapassaram os 200 milhões em todo o mundo. Um dos destaques do serviço é o desconto em mais de 60 mil farmácias nos Estados Unidos.
+
+A plataforma oferece entrega gratuita de produtos para pedidos acima de US$ 35 nos EUA, contando com 10 milhões de itens disponíveis para entrega imediata no país.
+
+As horas de streaming disponíveis na plataforma cresceram 70% no comparativo anual. A companhia destaca ainda que a Amazon Studios foi a primeira produtora voltada para uma plataforma de streaming a vencer um Globo de Ouro, com o filme “O Som do Silêncio”.
 
 # Os custos operacionais da Amazon
 
