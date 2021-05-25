@@ -12,7 +12,7 @@ O Prime Video é um serviço de vídeo sob demanda. Competindo com a Netflix, Di
 
 
 
-# Amazon Prime Vídeo e suas fontes de receita
+# Amazon Prime Vídeo e suas fontes de receita.
 
 ![](https://disfold.com/wp-content/uploads/2020/04/amazon-revenue-streams-2019.jpg)
 
