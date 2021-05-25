@@ -1,0 +1,114 @@
+* Caso de Uso (Realizar Cadastro no Prime Vídeo)
+
+
+| Título | Realizar Cadastro no Prime Vídeo |
+| Descrição do caso de Uso | É necessário que o usuário realize o cadastro para ter acesso ao sistema do Prime Vídeo e possa acessar os filmes e séries que deseja consumir |
+| Atores| Usuário |
+
+=Fluxo Básico=
+
+| Não possuir cadastro no sistema, Acesso á internet |
+| Finalizar cadastro e autenticação |
+
+=Fluxo Principal=
+
+| Usuário preenche os dados solicitados no cadastro |
+| Usuário fornece os dados necessários para realizar pagamento |
+
+=Tratamento de Exceção=
+
+| Dados pessoais inválidos ou incompatíveis |
+| Forma de pagamento inválida |
+
+
+* Caso de Uso (Buscar Filmes e Séries específicos)
+
+
+| Título | Buscar Filmes e Séries específicos |
+| Descrição do caso de Uso | A opção de consulta por filmes/séries especificas é feita pelo usuário que deseja um determinado tipo de filme, seja sua pesquisa feita por: título do filme, gênero e que retorna tipos semelhantes caso não encontre o especificado  |
+| Atores| Usuário |
+
+=Fluxo Básico=
+
+| O usuário de estar logado no sistema |
+| Lista de Filmes/Séries é retornado ao usuário |
+
+=Fluxo Principal=
+
+| Usuário deve digitar o título do filma/série na campo de busca |
+| São filtrados todas as mídias que estão presentes na plataforma e que tem título semelhantes ao que foi requisitado pelo usuário |
+
+=Tratamento de Exceção=
+
+| Filmes que não estão cadastrados no Prime Vídeo |
+
+* Caso de Uso (Comunicar-se com equipe de suporte)
+
+| Título | Comunicar-se com equipe de suporte |
+| Descrição do caso de Uso | É necessário ter uma equipe de suporte atuante para atender solicitações demandadas pelos clientes |
+| Atores| Usuário |
+
+=Fluxo Básico=
+
+| Detectar inconsistência ou necessidade de atendimento  |
+| Resolução das solicitações recebidas |
+
+=Fluxo Principal=
+
+| Usuário necessita de uma nova autenticação e precisa contatar equipe de suporte |
+| Usuário informa meio para realizar nova autenticação |
+
+=Tratamento de Exceção=
+
+
+* Caso de Uso (Controlar tempo de execução de filmes/séries)
+
+
+| Título | Controlar tempo de execução de filmes/séries |
+| Descrição do caso de Uso | É necessário que exista uma forma de controlar o tempo de execução dos filmes/séries |
+| Atores| Usuário |
+
+=Fluxo Básico=
+
+|O botão de “PLAY” ou assistir deve estar visível durante toda a navegação na série ou filme escolhido |
+
+=Fluxo Principal=
+
+| Ao “PAUSAR” as opções de legenda, idioma, outros episódios e avançar ou o caminho para eles devem estar nitidamente disponíveis
+ |
+| Qualidade do vídeo |
+
+=Tratamento de Exceção=
+
+
+* Caso de Uso (Listar informações com a opção "Raio-X")
+
+
+| Título | Listar informações com a opção "Raio-X" |
+| Descrição do caso de Uso | Ao clicar na tela ou pausar aparecerá a opção “RAIO-X” |
+| Atores| Usuário |
+
+=Fluxo Básico=
+
+| Raio-X disponível ao clicar na tela durante a exibição da série ou filme |
+| Detalhamento do filme/série |
+
+=Fluxo Principal=
+
+| Informação sobre os atores que estão em cena no momento do clique na tela, como:
+Nome;
+Foto de Perfil;
+Outro trabalhos;
+Breve biografia;
+Galeria de fotos;
+ |
+| Informação sobre a trilha sonora geral no clique na tela, como: 
+Música;
+Banda;
+Momento exato que toca no episódio/filme;
+ |
+
+=Tratamento de Exceção=
+
+
+
