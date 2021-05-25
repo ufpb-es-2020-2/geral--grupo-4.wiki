@@ -5,7 +5,6 @@ incluindo entrega gratuita de um ou dois dias, streaming de música e vídeo (Am
 benefícios. A Amazon reporta mais de 150 milhões de assinantes em todo o mundo para o Amazon Prime
 a partir de janeiro de 2020. 
 
-![](file:///C:/Users/Jonas%20Bernardino/Downloads/numero_de_assinantes.jpg)
 
 O Prime Video é um serviço de vídeo sob demanda. Competindo com a Netflix, Disney + e outras ofertas de vídeo sob demanda, o Amazon Prime Vídeo propõe um conteúdo exclusivo da Amazon Studios, especializado no desenvolvimento, distribuição e produção de séries e filmes de televisão.
 
