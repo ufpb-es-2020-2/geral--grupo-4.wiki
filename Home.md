@@ -10,3 +10,9 @@ Para que você tenha acesso aos filmes e séries do Amazon Prime Vídeo, é nece
 
 A interface do Prime Vídeo é de fácil usabilidade, com os filmes e séries separados por gênero, incluindo a programação infantil. Você ainda  pode  criar  uma  lista  com  suas  séries  e  filmes  favoritos  para facilitar a sua busca.
 
+# Qual preço do Amazon Prime Video?
+
+O plano mensal do Amazon Prime, que já inclui a assinatura do Prime Video, além de outros benefícios como o frete grátis, custa R$9,90. Se você escolher o plano mensal, sua assinatura será cobrada após os 30 dias de acesso grátis à plataforma. 
+
+Optando pelo plano anual que custa R$89,00 você ganha 25% de desconto no total da assinatura.
+
