@@ -42,6 +42,8 @@ A plataforma oferece entrega gratuita de produtos para pedidos acima de US$ 35 n
 
 As horas de streaming disponíveis na plataforma cresceram 70% no comparativo anual. A companhia destaca ainda que a Amazon Studios foi a primeira produtora voltada para uma plataforma de streaming a vencer um Globo de Ouro, com o filme “O Som do Silêncio”.
 
+A Amazon espera atingir receita de vendas de US$ 110 bilhões a US$ 116 bilhões no segundo trimestre, com lucro operacional entre US$ 4,5 bilhões e US$ 8 bilhões. O Prime Day, dia de ofertas na plataforma de vendas, está previsto para o segundo trimestre.
+
 # Os custos operacionais da Amazon
 
 A maior despesa de todas, **custo das vendas** inclui o preço de compra de produtos de consumo, custos de remessa de entrada e saída e centros de classificação e entrega, se a Amazon for o fornecedor de serviços de transporte, bem como os custos de hospedagem e distribuição de mídia digital.
